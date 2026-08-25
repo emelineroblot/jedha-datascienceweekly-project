@@ -19,7 +19,8 @@ Compétition de type Kaggle. Métrique d'évaluation imposée : **F1-score sur l
 Modèle livré : réentraîné sur les 284 580 lignes du train, seuil de décision 0.39 recalculé en
 cross-validation sur l'intégralité du jeu. **F1 en cross-validation : 0.7704.**
 
-> Score leaderboard : *à compléter après retour du correcteur.*
+`submission.csv` contient les 31 620 prédictions au format attendu (`index,converted`), validées
+par cinq assertions en fin de notebook.
 
 ---
 
